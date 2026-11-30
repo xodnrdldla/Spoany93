@@ -1,0 +1,13 @@
+{
+  "name": "pt-booking-center",
+  "version": "1.0.0",
+  "description": "PT 예약 센터 - 회원/트레이너/관리자 예약 사이트 (외부 패키지 없음)",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --test test/server.test.js",
+    "backup": "node --disable-warning=ExperimentalWarning scripts/backup.js"
+  }
+}
